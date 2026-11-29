@@ -4,14 +4,17 @@
 
 <!-- mcp-name: io.github.derdennis1012/proxmox-ops-mcp -->
 
-An [MCP](https://modelcontextprotocol.io) server for Proxmox VE, built for operations
-work: finding out what is wrong with a cluster, whether the backups are actually there,
-and whether a node can be taken down for maintenance. Write access exists, but it is off
-by default and every change needs an explicit second call.
+A Proxmox MCP server for AI assistants such as Claude, Cursor and VS Code. It gives
+Proxmox VE AI-ready operations tools: Ceph and ZFS diagnostics, disk and SMART health,
+backup audits and maintenance planning. It answers questions like what is wrong with a
+cluster, whether the backups are actually there, and whether a node can be taken down.
+Write access exists, but it is off by default and every change needs an explicit second
+call. Built on the [Model Context Protocol](https://modelcontextprotocol.io).
 
 [![CI](https://github.com/derdennis1012/proxmox-ops-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/derdennis1012/proxmox-ops-mcp/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/derdennis1012/proxmox-ops-mcp/graph/badge.svg)](https://codecov.io/gh/derdennis1012/proxmox-ops-mcp)
 [![PyPI](https://img.shields.io/pypi/v/proxmox-ops-mcp)](https://pypi.org/project/proxmox-ops-mcp/)
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/qadsoft)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ## Why another Proxmox MCP server
@@ -183,6 +186,10 @@ explains the layout, and [CONTRIBUTING.md](CONTRIBUTING.md) explains how to cont
 Documentation site: <https://derdennis1012.github.io/proxmox-ops-mcp/>. Planned next:
 direct Proxmox Backup Server checks (garbage collection, prune and verify jobs),
 replication jobs, guest snapshot hygiene.
+
+## Support
+
+If this saves you time on a cluster, you can [buy me a coffee](https://buymeacoffee.com/qadsoft).
 
 ## License
 
